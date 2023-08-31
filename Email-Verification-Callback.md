@@ -11,11 +11,11 @@
 - POST
 
 **Parameters:** 
-###### **Headers:** 
+**Headers:** 
 |Parameter Name|Parameter Value|Required|Type|Description|
 |:----    |:---|:----- |:-----   |:-----   |
 |Content-Type |application/json  | Yes  |   |   |  |
-###### **Body:** 
+**Body:** 
 |Parameter Name|Type|Required|Description|
 |:----    |:---|:----- |:-----   |
 |messageId |string  |Yes   |  Email ID |
