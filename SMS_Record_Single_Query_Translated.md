@@ -49,7 +49,7 @@ curl --location --request POST 'http://api2.nxcloud.com/api/sms/ge' \
 
  **Return Parameter Description** 
 
-|Parameter|Type|Parameter｜Description|
+|Parameter|Type|Parameter|Description|
 |:-----  |:-----|-----|-----|
 |code |string   | 接口返回值|Interface return value|
 |senderid |string  |短信senderid |SMS senderid |
