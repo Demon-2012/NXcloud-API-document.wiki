@@ -1,4 +1,4 @@
-Brief Description:
+rief Description:
 
 - SMS Uplink via DID number
 
