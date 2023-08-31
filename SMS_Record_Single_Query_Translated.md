@@ -49,21 +49,21 @@ curl --location --request POST 'http://api2.nxcloud.com/api/sms/ge' \
 
  **Return Parameter Description** 
 
-|Parameter|Type|Description|
-|:-----  |:-----|-----|
-|code |string   |Interface return value|
-|senderid |string  |SMS senderid |
-|body |string   |SMS content |
-|phone |string   |Target number with country code |
-|msgid |string   |SMS id |
-|delivery_status |string   |Submission status |
-|billing_size |number   |Billing count |
-|billing_price |number   |Billing unit price |
-|date |string   |Send date |
-|delivery_time |string   |DR date |
-|billing_status |string   |Billing status |
-|network |string   |Operator |
-|dr |string   |Operator receipt |  
+|Parameter|Type|Parameter｜Description|
+|:-----  |:-----|-----|-----|
+|code |string   | 接口返回值|Interface return value|
+|senderid |string  |短信senderid |SMS senderid |
+|body |string   |短信内容 |SMS content |
+|phone |string   |目标号码, 带国家号 |Target number with country code |
+|msgid |string   |短信id |SMS id |
+|delivery_status |string   |提交状态 |Submission status |
+|billing_size |number   |计费条数 |Billing count |
+|billing_price |number   |计费单价 |Billing unit price |
+|date |string   |发送日期 |Send date |
+|delivery_time |string   |dr日期 |DR date |
+|billing_status |string   |计费状态 |Billing status |
+|network |string   |运营商 |Operator |
+|dr |string   |运营商回执 |Operator receipt |  
 
  **Remarks** 
 
