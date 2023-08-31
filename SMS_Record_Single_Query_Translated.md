@@ -69,7 +69,7 @@ curl --location --request POST 'http://api2.nxcloud.com/api/sms/ge' \
 
 - Error codes
 
-|code|说明|
+|code|Description|
 |:----- |:-----|
 |0 |success | 
 |1|params invalid |
