@@ -72,7 +72,7 @@ curl --location --request POST 'http://api2.nxcloud.com/api/email/dr' \
 
  **Response Parameter Descriptions** 
 
-|参数名|类型|Description|
+|Parameter|Type|Description|
 |:----    |:---   |:-----   |
 |message |string  |  Return message |
 |result |object  |  Request result |
