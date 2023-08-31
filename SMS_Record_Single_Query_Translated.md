@@ -50,7 +50,7 @@ curl --location --request POST 'http://api2.nxcloud.com/api/sms/ge' \
  **Return Parameter Description** 
 
 |Parameter|Type|Parameter|Description|
-|:-----  |:-----|-----|-----|
+|:-----  |:-----|:-----|:-----|
 |code |string   | 接口返回值|Interface return value|
 |senderid |string  |短信senderid |SMS senderid |
 |body |string   |短信内容 |SMS content |
@@ -70,7 +70,7 @@ curl --location --request POST 'http://api2.nxcloud.com/api/sms/ge' \
 - Error codes
 
 |code|说明|
-|:----- |-----|
+|:----- |:-----|
 |0 |success | 
 |1|params invalid |
 |2 |keys invalid | 
