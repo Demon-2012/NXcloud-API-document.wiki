@@ -10,7 +10,7 @@
 **Parameters:** 
 
 |Parameter|Required|Type|Description|
-|:----    |:---|:----- |-----   |
+|:----    |:---|:----- |:-----   |
 |appkey   |Yes|string |SMS application appkey  |
 |secretkey   |Yes|string |SMS application secretkey  |
 |date   |Yes|string |Date (yyyyMMdd)  |
@@ -50,7 +50,7 @@ curl --location --request POST 'http://api2.nxcloud.com/api/sms/ge' \
  **Return Parameter Description** 
 
 |Parameter|Type|Description|
-|:-----  |:-----|-----|
+|:-----  |:-----|:-----|
 |code |string   |Interface return value|
 |senderid |string  |SMS senderid |
 |body |string   |SMS content |
@@ -70,7 +70,7 @@ curl --location --request POST 'http://api2.nxcloud.com/api/sms/ge' \
 - Error codes
 
 |code|说明|
-|:----- |-----|
+|:----- |:-----|
 |0 |success | 
 |1|params invalid |
 |2 |keys invalid | 
